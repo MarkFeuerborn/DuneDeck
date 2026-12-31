@@ -51,7 +51,7 @@ static void BootSplash_Init(void)
 	s_bootTft.setTextColor(TFT_GREEN, TFT_BLACK);
 	s_bootTft.setTextSize(2);
 	s_bootTft.setCursor(4, 4);
-	s_bootTft.println("OpenDUNE T-Deck");
+	s_bootTft.println("DuneDeck");
 	s_bootTft.setTextSize(1);
 	s_bootTft.setTextColor(TFT_WHITE, TFT_BLACK);
 	s_bootLine = 28;
